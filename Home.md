@@ -51,7 +51,7 @@ and how those who become disabled are then reacclimated and treated society. Spe
 
 ### 3.0 Possible Datasets
 ##### 3.1 Dataset 1: American Institute of Research
-The first dataset gives information about the estimated lost income of the disabled with Bachelor’s Degrees by comparing the income between those who have disabilities and those who don’t.  
+The first dataset gives detailed information about those with disabilities regarding their eligibility for Social Security Administration (SSA) and the benefits received. This may be beneficial for understanding the demographics of those that have various disabilities.
 [Click here to access the dataset](https://www.ssa.gov/disability/data/SSA-SA-FYWL.csv)
 ##### 3.2 Dataset 2: U.S. Department of Labor
 Our next possible dataset contains examines the occupational distributions of
