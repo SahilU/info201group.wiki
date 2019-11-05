@@ -59,12 +59,12 @@ those with disabilities in various industries and compares that information with
 [Click here to access the dataset](https://www.dol.gov/odep/xls/DisabilityOccupationalProjections2012-2022.xls)
 ### 4.0 Information Visualizations
 ##### 4.1 An Uneven Playing Field
-![Education and Disability](/images/disability_infographic1.png)  
+![Education and Disability](https://www.air.org/sites/default/files/disability-unequal-pay-infographic-press-releasev4-01.png)  
 _Shows the disparities in the income gap of those with varying educations and
 further highlights the gap in the pay between able-bodied people and disabled
 people. The visual makes it clear that those with disabilities receive less pay._
 ##### 4.2 Our Nation's Veterans
-![Veteran Status and Location](/images/disability_infographic2.png)
+![Veteran Status and Location](https://www.census.gov/content/census/en/library/visualizations/2015/comm/our-nation-s-veterans/jcr:content/map.detailitem.950.high.png/1525721650875.png)
 _Highlights the distribution on a geographic map of civilian veterans
 as well as their period of service. Also provides key details regarding the median income of veterans, demographics of veterans, population, etc._
 
